@@ -1,5 +1,7 @@
 # DrosoPath
 
+[![CI/CD](https://github.com/NebulaStack-prog/Droso-Path/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/NebulaStack-prog/Droso-Path/actions/workflows/ci-cd.yml)
+
 > Intelligence begins with exploration.
 
 | Project Information | Details |
@@ -97,6 +99,20 @@ python DrosoPath.py
 No third-party Python packages are required.
 
 [Source code](DrosoPath.py)
+
+## Testing and CI/CD
+
+Run the simulation regression suite locally:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+GitHub Actions checks Python syntax, runs the model tests and builds a standalone Windows executable with PyInstaller. The build and its SHA-256 checksum are available as workflow artifacts for 14 days.
+
+A pushed version tag such as `v0.1.0` triggers release publication after all checks succeed. The tag must match the source code's VERSION constant. Existing releases are not overwritten automatically.
+
+GUI interactions are not covered by the model regression suite.
 
 ## Scientific Scope
 
