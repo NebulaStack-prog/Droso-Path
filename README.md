@@ -96,11 +96,9 @@ Experimental results can be exported as CSV or JSON for further analysis.
 - Depth-first search (DFS)
 - Breadth-first search (BFS)
 
-## Installation
+## 💾 Installation
 
-### 💾 Run from source
-
-- Download the Windows executable from Releases: [more...]()
+- Download the Windows executable from Releases: [more...](https://github.com/NebulaStack-prog/Droso-Path/releases)
 
 - Or run with Python original source code: [more...](DrosoPath.py)
 
