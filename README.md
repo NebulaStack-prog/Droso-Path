@@ -1,6 +1,6 @@
-# DrosoPath
+# Droso Path
 
-[![CI/CD](https://github.com/NebulaStack-prog/Droso-Path/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/NebulaStack-prog/Droso-Path/actions/workflows/ci-cd.yml)
+<img src="DP.png" width="200" alt="DrosoPath emblem">
 
 > Intelligence begins with exploration.
 
@@ -14,25 +14,35 @@
 | Language | Python |
 | Status | Initial version completed |
 
-## Overview
+> [![CI/CD](https://github.com/NebulaStack-prog/Droso-Path/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/NebulaStack-prog/Droso-Path/actions/workflows/ci-cd.yml)
+
+## 📖 Overview
 
 DrosoPath is a bio-inspired research simulator designed to explore autonomous navigation and machine decision-making.
 
 Inspired by the navigation of fruit flies (Drosophila), the project models an agent searching for an odor source inside a maze. The local navigation strategies rely on neighboring odor concentrations, with optional spatial memory, rather than a complete map of the environment.
 
-## Key Features
+## 📋 Key Features
 
 - Procedurally generated mazes with three sizes and reproducible seeds
+
 - Stationary odor diffusion model with wall-aware propagation
+
 - Four navigation strategies
+
 - Adjustable sensor noise and memory penalty
+
 - Real-time odor heatmap, agent trail and concentration history
+
 - Automatic and step-by-step simulation
+
 - Shortest-path visualization
+
 - Automated comparative experiments
+
 - CSV and JSON data export
 
-## Navigation Strategies
+## 🗂 Navigation Strategies
 
 | Strategy | Description |
 |---|---|
@@ -43,7 +53,7 @@ Inspired by the navigation of fruit flies (Drosophila), the project models an ag
 
 BFS serves as an optimal reference, not as a local-sensing agent.
 
-## Mathematical Model
+## 📓 Mathematical Model
 
 The odor source has a fixed concentration of 1. The concentration in every other accessible cell is calculated iteratively using the mean concentration of its accessible neighbors multiplied by a retention coefficient of 0.94.
 
@@ -51,7 +61,7 @@ The gradient-based agent evaluates neighboring cells using their logarithmic odo
 
 The odor field is calculated before navigation begins and remains stationary throughout a trial.
 
-## Interface
+## 🖥 Interface
 
 | Control | Function |
 |---|---|
@@ -66,7 +76,7 @@ The odor field is calculated before navigation begins and remains stationary thr
 | Generate | Create a maze |
 | Space / Esc | Start or pause / pause |
 
-## Research Mode
+## 📝 Research Mode
 
 The comparative benchmark performs 80 trials: 20 trials for each navigation strategy on the same maze, using paired trial seeds.
 
@@ -78,7 +88,7 @@ For successful trials, efficiency is the shortest-path length divided by the act
 
 Experimental results can be exported as CSV or JSON for further analysis.
 
-## Technology Stack
+## 🛠 Technology Stack
 
 - Python
 - Tkinter / ttk
@@ -88,55 +98,16 @@ Experimental results can be exported as CSV or JSON for further analysis.
 
 ## Installation
 
-### Run from source
+### 💾 Run from source
 
-Install Python 3 with Tkinter support, then run:
+- Download the Windows executable from Releases: [more...]()
 
-```bash
-python DrosoPath.py
-```
+- Or run with Python original source code: [more...](DrosoPath.py)
 
-No third-party Python packages are required.
-
-[Source code](DrosoPath.py)
-
-## Testing and CI/CD
-
-Run the simulation regression suite locally:
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-GitHub Actions checks Python syntax, runs the model tests and builds a standalone Windows executable with PyInstaller. The build and its SHA-256 checksum are available as workflow artifacts for 14 days.
-
-A pushed version tag such as `v0.1.0` triggers release publication after all checks succeed. The tag must match the source code's VERSION constant. Existing releases are not overwritten automatically.
-
-GUI interactions are not covered by the model regression suite.
-
-## Scientific Scope
+## 💻 Scientific Scope
 
 DrosoPath is a simplified, biologically inspired computational model, not a reconstruction of the Drosophila brain. The current version implements rule-based navigation and spatial memory; it does not yet include neural networks or reinforcement learning.
 
-## Roadmap
-
-- [x] Procedural maze generation
-- [x] Odor diffusion model
-- [x] Local sensing and spatial memory
-- [x] Comparative experiments
-- [x] Experimental data export
-- [ ] Extended experiments across multiple environments
-- [ ] Dynamic odor fields
-- [ ] Reinforcement Learning agents
-
-## Explore NESTIMS
-
-- [HELLO-USER](https://github.com/NebulaStack-prog/HELLO-USER)
-- [NESTIMS Hub](https://github.com/NebulaStack-prog/NebulaStack-Hub)
-- [Infotech](https://github.com/NebulaStack-prog/NebulaStack-Infotech)
-
----
-
-**NESTIMS · Est. 2025**
+## 📸 Screenshots
 
 © NESTIMS
