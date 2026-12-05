@@ -108,4 +108,10 @@ DrosoPath is a simplified, biologically inspired computational model, not a reco
 
 ## 📸 Screenshots
 
+![](DP_1.png)
+
+![](DP_2.png)
+
+![](DP_3.png)
+
 © NESTIMS
